@@ -41,9 +41,6 @@ htmlcov/
 # mypy
 .mypy_cache/
 
-# alembic
-alembic/versions/*.py
-!alembic/versions/__init__.py
 
 # Logs
 *.log
@@ -98,3 +95,13 @@ docs/_build/
 
 # mkdocs
 /site
+
+# Локальные конфиги (генерируются при setup)
+.anmicius-config.json
+docker-compose.yml
+nginx/nginx.conf
+init-admin.py
+nginx/ssl/
+
+# Бэкапы
+backups/
