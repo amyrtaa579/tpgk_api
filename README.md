@@ -25,7 +25,7 @@ newgrp docker
 ### 2. Клонирование и настройка
 
 ```bash
-git clone https://github.com/LUXDIAN/anmicius-api.git /opt/tpgk_api
+git clone https://github.com/amyrtaa579/tpgk-api.git /opt/tpgk_api
 cd /opt/tpgk_api
 chmod +x anmicius-cli.py
 ```
