@@ -1,0 +1,18 @@
+{
+  "domain": "anmicius-horizon.ru",
+  "subdomains": {
+    "api": "api.anmicius-horizon.ru",
+    "admin": "admin.anmicius-horizon.ru",
+    "minio": "minio.anmicius-horizon.ru",
+    "www": "www.anmicius-horizon.ru"
+  },
+  "http_port": "80",
+  "https_port": "443",
+  "minio_console_port": "4443",
+  "postgres_password": "HxLkRREBZkxgIJ355k-b",
+  "jwt_secret": "b280a33d48686b0dbe380f66285a03ff3bca81105a8fb2d2f82473b8798bfb4a",
+  "minio_access_key": "JO8XopTAj7XT0ZZ4",
+  "minio_secret_key": "OENoWYXciJyv2WsmygHB",
+  "admin_password": "admin123",
+  "email": "luxidianlux@gmail.com"
+}
